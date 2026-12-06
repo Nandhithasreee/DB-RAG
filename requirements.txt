@@ -1,0 +1,11 @@
+
+streamlit
+python-dotenv
+psycopg2-binary
+pypdf
+PyMuPDF
+sentence-transformers
+faiss-cpu
+numpy
+ollama
+groq

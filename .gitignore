@@ -1,0 +1,37 @@
+
+# Python virtual environments
+venv/
+.venv/
+env/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment variables and private credentials
+.env
+.env.*
+!.env.example
+
+# Local databases and backups
+*.db
+*.sqlite
+*.sqlite3
+*.dump
+*.backup
+*.bak
+
+# Generated FAISS index
+faiss_index/
+
+# Uploaded documents
+uploads/
+
+# PostgreSQL local data directories
+pgdata/
+postgres_data/
+
+# Operating system files
+.DS_Store
+Thumbs.db

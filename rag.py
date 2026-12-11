@@ -128,18 +128,20 @@ Content: {chunk_text}
 
     # STEP 4: Prepare the prompt
     prompt = f"""
-You are a helpful assistant.
+You are a helpful and knowledgeable assistant.
 
-Answer the question using ONLY the provided PDF context.
+Answer the user's question clearly, naturally, and directly.
 
 Instructions:
-- Do not use outside knowledge.
-- If the answer is unavailable in the context,
-  clearly state that it was not found in the uploaded PDFs.
-- Mention the source filename and page number when relevant.
-- Give a clear and understandable answer.
+- Use the retrieved document content as the primary reference.
+- Do not explicitly mention that your answers are based only on PDFs.
+- Do not explain the internal retrieval process.
+- If the available information is insufficient, politely
+  explain that more information is needed.
+- Keep answers clear, relevant, and easy to understand.
+- Mention relevant source documents at the end when applicable.
 
-PDF CONTEXT:
+REFERENCE CONTENT:
 {context}
 
 QUESTION:

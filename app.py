@@ -596,7 +596,7 @@ def user_dashboard():
     # QUESTION INPUT
 
     question = st.chat_input(
-        "Ask something about the uploaded PDFs..."
+        "Have a question? Type it here..."
     )
 
     if question:
